@@ -1,0 +1,318 @@
+# VideoAutoEditor .gitignore
+
+# ============================================
+# Python / Backend
+# ============================================
+
+# Python virtual environment
+backend/venv/
+backend/env/
+backend/.venv/
+
+# Python cache
+backend/**/__pycache__/
+backend/**/*.py[cod]
+backend/**/*$py.class
+backend/**/*.so
+
+# Distribution / packaging
+backend/.Python
+backend/build/
+backend/develop-eggs/
+backend/dist/
+backend/downloads/
+backend/eggs/
+backend/.eggs/
+backend/lib/
+backend/lib64/
+backend/parts/
+backend/sdist/
+backend/var/
+backend/wheels/
+backend/pip-wheel-metadata/
+backend/share/python-wheels/
+backend/*.egg-info/
+backend/.installed.cfg
+backend/*.egg
+
+# PyInstaller
+backend/*.manifest
+backend/*.spec
+
+# Unit test / coverage reports
+backend/htmlcov/
+backend/.tox/
+backend/.nox/
+backend/.coverage
+backend/.coverage.*
+backend/.cache
+backend/nosetests.xml
+backend/coverage.xml
+backend/*.cover
+backend/*.py,cover
+backend/.hypothesis/
+backend/.pytest_cache/
+
+# Jupyter Notebook
+backend/.ipynb_checkpoints
+
+# IPython
+backend/profile_default/
+backend/ipython_config.py
+
+# pyenv
+backend/.python-version
+
+# Environments
+backend/.env
+backend/.env.local
+backend/.venv
+backend/env/
+backend/venv/
+backend/ENV/
+backend/env.bak/
+backend/venv.bak/
+
+# SQLite databases
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+backend/*.db-journal
+
+# Database files
+backend/app.db
+backend/test.db
+backend/video_editor.db
+
+# ============================================
+# Node.js / Frontend
+# ============================================
+
+# Dependencies
+frontend/node_modules/
+frontend/.pnp
+frontend/.pnp.js
+
+# Testing
+frontend/coverage/
+
+# Next.js
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+
+# Production
+frontend/build
+
+# Misc
+frontend/.DS_Store
+frontend/*.pem
+
+# Debug
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Local env files
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Vercel
+frontend/.vercel
+
+# Typescript
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+# ============================================
+# IDE / Editors
+# ============================================
+
+# VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================
+# OS Generated Files
+# ============================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ============================================
+# Application Specific
+# ============================================
+
+# Test files and directories
+testfiles/
+testfiles2/
+test_*.py
+test_*.json
+
+# Export directories (user-generated content)
+export/
+exports/
+output/
+outputs_export/
+
+# Temporary media files
+*.tmp
+temp/
+tmp/
+
+# Thumbnails and cache
+thumbnails/
+.cache/
+cache/
+
+# Logs
+*.log
+logs/
+backend/logs/
+frontend/logs/
+backend.log
+frontend.log
+
+# PID files
+*.pid
+
+# ============================================
+# Sensitive Data
+# ============================================
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.production
+*.env
+
+# Credentials and secrets
+secrets/
+credentials.json
+*-credentials.json
+*.pem
+*.key
+*.cert
+
+# API keys
+api_keys.txt
+.secrets
+
+# Private data
+private/
+confidential/
+
+# Database backups
+*.sql
+*.dump
+backup/
+backups/
+
+# User uploaded media (if storing locally)
+# Uncomment if you want to exclude user media
+# media/
+# uploads/
+# user_files/
+
+# ============================================
+# Build artifacts
+# ============================================
+
+# Compiled files
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Archives
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# ============================================
+# Project specific excludes
+# ============================================
+
+# Service management files (optional, comment out if needed)
+# service.bat
+# start.bat
+
+# Documentation build
+docs/_build/
+site/
+
+# Claude Code
+.claude/

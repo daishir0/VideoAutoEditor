@@ -1,0 +1,21 @@
+# VideoAutoEditor - Root Requirements
+# This is the main requirements file for the entire project
+
+# Backend requirements (FastAPI + Media Processing)
+# See backend/requirements.txt for detailed backend dependencies
+
+# To install backend dependencies:
+# cd backend
+# pip install -r requirements.txt
+
+# Frontend requirements (Next.js + React)
+# See frontend/package.json for detailed frontend dependencies
+
+# To install frontend dependencies:
+# cd frontend
+# npm install
+
+# System Requirements:
+# - Python 3.8+
+# - Node.js 18.x+
+# - FFmpeg (must be installed separately and added to PATH)
